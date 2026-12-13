@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSINT Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    
+    <header>
+        <h1>OSINT HUB</h1>
+        <div id="auth-buttons">
+            <button id="show-login">Вход</button>
+            <button id="show-register">Регистрация</button>
+        </div>
+        <div id="user-info" style="display:none;">
+            <span id="username-display"></span>
+            <span id="role-display"></span>
+            <button id="logout-btn">Выйти</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="topics-container">
+            <h2>Темы</h2>
+            <div id="topics-list"></div>
+            <div id="create-topic-section" style="display:none;">
+                <h3>Создать тему</h3>
+                <input type="text" id="topic-title" placeholder="Заголовок">
+                <textarea id="topic-content" placeholder="Содержание"></textarea>
+                <button id="create-topic-btn">Опубликовать</button>
+            </div>
+        </div>
+
+        <div id="admin-panel" style="display:none;">
+            <h2>Админ-панель</h2>
+            <div id="admin-users-list"></div>
+        </div>
+    </main>
+
+    <!-- Модальные окна -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div id="modal-content" class="modal-content">
+            <!-- Сюда будут загружаться формы -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
